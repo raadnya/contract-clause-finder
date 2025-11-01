@@ -1,0 +1,47 @@
+# --- Python / build ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.build/
+dist/
+.eggs/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Virtual envs ---
+venv/
+.venv/
+env/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Project data & caches ---
+# Hugging Face / transformers caches
+cache/
+.huggingface/
+transformers_cache/
+torch_cache/
+datasets/
+# Streamlit
+.streamlit/
+# FAISS / indices (yours)
+indices/
+*.index
+*.parquet
+
+# --- Secrets ---
+.env
+*.pem
+*.key
+
+# --- Upload samples / temp files ---
+uploads/
+*.pdf
+*.docx
+*.tmp
